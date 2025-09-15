@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marxl\\source\\repos\\System_gestion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A6F7199-922C-4C94-B5D4-634DCA76D289}|System_gestion\\System_gestion.csproj|c:\\users\\marxl\\source\\repos\\system_gestion\\system_gestion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A6F7199-922C-4C94-B5D4-634DCA76D289}|System_gestion\\System_gestion.csproj|solutionrelative:system_gestion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marxl\\source\\repos\\System_gestion\\System_gestion\\Program.cs",
+              "RelativeDocumentMoniker": "System_gestion\\Program.cs",
+              "ToolTip": "C:\\Users\\marxl\\source\\repos\\System_gestion\\System_gestion\\Program.cs*",
+              "RelativeToolTip": "System_gestion\\Program.cs*",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAswGcAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:19:15.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

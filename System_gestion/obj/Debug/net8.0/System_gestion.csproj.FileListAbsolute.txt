@@ -1,0 +1,14 @@
+C:\Users\marxl\source\repos\System_gestion\System_gestion\bin\Debug\net8.0\System_gestion.exe
+C:\Users\marxl\source\repos\System_gestion\System_gestion\bin\Debug\net8.0\System_gestion.deps.json
+C:\Users\marxl\source\repos\System_gestion\System_gestion\bin\Debug\net8.0\System_gestion.runtimeconfig.json
+C:\Users\marxl\source\repos\System_gestion\System_gestion\bin\Debug\net8.0\System_gestion.dll
+C:\Users\marxl\source\repos\System_gestion\System_gestion\bin\Debug\net8.0\System_gestion.pdb
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.AssemblyInfoInputs.cache
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.AssemblyInfo.cs
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.csproj.CoreCompileInputs.cache
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.dll
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\refint\System_gestion.dll
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.pdb
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\System_gestion.genruntimeconfig.cache
+C:\Users\marxl\source\repos\System_gestion\System_gestion\obj\Debug\net8.0\ref\System_gestion.dll
